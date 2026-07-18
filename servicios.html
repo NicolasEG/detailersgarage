@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Servicios · Detailers Garage</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Logo general */
+        .logo-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* Logo del header */
+        .header-logo {
+            display: block;
+            width: 115px;
+            flex-shrink: 0;
+        }
+
+        .header-logo .logo-image {
+            max-height: 76px;
+        }
+
+        /* Footer de servicios */
+        .services-footer {
+            padding: 70px 0 25px;
+            background: #050607;
+        }
+
+        .services-footer-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        /* Logo del footer */
+        .footer-logo {
+            display: block;
+            width: 150px;
+            flex-shrink: 0;
+        }
+
+        .services-footer-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .services-footer-links span,
+        .services-footer-links a {
+            color: #7f8790;
+            font-family: var(--font-mono);
+            font-size: 9px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+
+        .services-footer-links a {
+            transition: color 0.3s ease;
+        }
+
+        .services-footer-links a:hover {
+            color: #ffffff;
+        }
+
+        @media (max-width: 850px) {
+            .header-logo {
+                width: 92px;
+            }
+
+            .header-logo .logo-image {
+                max-height: 62px;
+            }
+
+            .footer-logo {
+                width: 130px;
+            }
+
+            .services-footer-content {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .services-footer-links {
+                width: 100%;
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="nav-wrap">
+
+            <!-- Logo real del header -->
+            <a
+                href="index.html"
+                class="header-logo"
+                aria-label="Detailers Garage - Inicio"
+            >
+                <img
+                    src="assets/img/logo.png"
+                    alt="Detailers Garage"
+                    class="logo-image"
+                >
+            </a>
+
+            <button
+                class="menu-button"
+                type="button"
+                aria-label="Abrir menú"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a
+                    class="active"
+                    href="servicios.html"
+                >
+                    Servicios
+                </a>
+
+                <a href="contacto.html">
+                    Contacto
+                </a>
+
+                <a
+                    href="contacto.html"
+                    class="nav-cta"
+                >
+                    Reservar turno
+                    <b>↗</b>
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- HERO DE SERVICIOS -->
+        <section class="page-hero services-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    Servicios / 06 disciplinas
+                </p>
+
+                <h1>
+                    INGENIERÍA
+                    <br>
+                    <span>DEL DETALLE.</span>
+                </h1>
+
+                <p>
+                    Cada proceso tiene un propósito. Elegí el nivel
+                    de cuidado que tu auto merece.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- LISTA DE SERVICIOS -->
+        <section class="service-list section">
+
+            <div class="container">
+
+                <!-- PPF -->
+                <article class="service-detail">
+
+                    <div class="detail-image detail-1">
+                        <span>01</span>
+                    </div>
+
+                    <div class="detail-copy">
+
+                        <p class="eyebrow">
+                            Paint Protection Film
+                        </p>
+
+                        <h2>PPF</h2>
+
+                        <p>
+                            Película transparente de alta resistencia contra
+                            piedras, rayas, insectos y contaminación.
+                        </p>
+
+                        <ul>
+                            <li>✓ Autorreparable</li>
+                            <li>✓ Acabado invisible</li>
+                            <li>✓ Garantía extendida</li>
+                        </ul>
+
+                        <a
+                            href="contacto.html"
+                            class="text-link"
+                        >
+                            Consultar servicio →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- CERÁMICO -->
+                <article class="service-detail">
+
+                    <div class="detail-image detail-2">
+                        <span>02</span>
+                    </div>
+
+                    <div class="detail-copy">
+
+                        <p class="eyebrow">
+                            Coating de alto rendimiento
+                        </p>
+
+                        <h2>CERÁMICO</h2>
+
+                        <p>
+                            Recubrimiento nanotecnológico con brillo,
+                            repelencia y protección química duradera.
+                        </p>
+
+                        <ul>
+                            <li>✓ Brillo profundo</li>
+                            <li>✓ Efecto hidrofóbico</li>
+                            <li>✓ Fácil mantenimiento</li>
+                        </ul>
+
+                        <a
+                            href="contacto.html"
+                            class="text-link"
+                        >
+                            Consultar servicio →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- POLARIZADOS -->
+                <article class="service-detail">
+
+                    <div class="detail-image detail-3">
+                        <span>03</span>
+                    </div>
+
+                    <div class="detail-copy">
+
+                        <p class="eyebrow">
+                            Confort y protección UV
+                        </p>
+
+                        <h2>POLARIZADOS</h2>
+
+                        <p>
+                            Láminas premium para privacidad,
+                            reducción térmica y bloqueo UV.
+                        </p>
+
+                        <ul>
+                            <li>✓ Rechazo térmico</li>
+                            <li>✓ Protección UV</li>
+                            <li>✓ Múltiples tonos</li>
+                        </ul>
+
+                        <a
+                            href="contacto.html"
+                            class="text-link"
+                        >
+                            Consultar servicio →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- INTERIORES -->
+                <article class="service-detail">
+
+                    <div class="detail-image detail-4">
+                        <span>04</span>
+                    </div>
+
+                    <div class="detail-copy">
+
+                        <p class="eyebrow">
+                            Restauración de habitáculo
+                        </p>
+
+                        <h2>INTERIORES</h2>
+
+                        <p>
+                            Limpieza profunda y sanitización de cueros,
+                            textiles, plásticos y techo.
+                        </p>
+
+                        <ul>
+                            <li>✓ Vapor y extracción</li>
+                            <li>✓ Nutrición de cueros</li>
+                            <li>✓ Neutralización de olores</li>
+                        </ul>
+
+                        <a
+                            href="contacto.html"
+                            class="text-link"
+                        >
+                            Consultar servicio →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- SACABOLLOS -->
+                <article class="service-detail">
+
+                    <div class="detail-image detail-5">
+                        <span>05</span>
+                    </div>
+
+                    <div class="detail-copy">
+
+                        <p class="eyebrow">
+                            Reparación sin pintura
+                        </p>
+
+                        <h2>SACABOLLOS</h2>
+
+                        <p>
+                            Recuperación precisa del panel preservando
+                            la pintura original.
+                        </p>
+
+                        <ul>
+                            <li>✓ Sin repintado</li>
+                            <li>✓ Proceso preciso</li>
+                            <li>✓ Resultado original</li>
+                        </ul>
+
+                        <a
+                            href="contacto.html"
+                            class="text-link"
+                        >
+                            Consultar servicio →
+                        </a>
+
+                    </div>
+
+                </article>
+
+                <!-- DETAILING COMPLETO -->
+                <article class="service-detail">
+
+                    <div class="detail-image detail-6">
+                        <span>06</span>
+                    </div>
+
+                    <div class="detail-copy">
+
+                        <p class="eyebrow">
+                            Transformación integral
+                        </p>
+
+                        <h2>DETAILING COMPLETO</h2>
+
+                        <p>
+                            Descontaminado, corrección de pintura,
+                            protección exterior y renovación interior.
+                        </p>
+
+                        <ul>
+                            <li>✓ Corrección multietapa</li>
+                            <li>✓ Protección integral</li>
+                            <li>✓ Entrega de exhibición</li>
+                        </ul>
+
+                        <a
+                            href="contacto.html"
+                            class="text-link"
+                        >
+                            Consultar servicio →
+                        </a>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="services-footer">
+
+        <div class="container services-footer-content">
+
+            <!-- Logo real del footer -->
+            <a
+                href="index.html"
+                class="footer-logo"
+                aria-label="Detailers Garage - Inicio"
+            >
+                <img
+                    src="assets/img/logo.png"
+                    alt="Detailers Garage"
+                    class="logo-image"
+                    loading="lazy"
+                >
+            </a>
+
+            <div class="services-footer-links">
+
+                <span>
+                    © 2026 DETAILERS GARAGE
+                </span>
+
+                <a href="contacto.html">
+                    Contacto →
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

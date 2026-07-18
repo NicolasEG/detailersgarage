@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Contacto · Detailers Garage</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        /* Logo general */
+        .logo-image {
+            display: block;
+            width: 100%;
+            height: auto;
+            object-fit: contain;
+        }
+
+        /* Logo del header */
+        .header-logo {
+            display: block;
+            width: 115px;
+            flex-shrink: 0;
+        }
+
+        .header-logo .logo-image {
+            max-height: 76px;
+        }
+
+        /* Footer completo de contacto */
+        .contact-footer {
+            padding: 70px 0 25px;
+            background: #050607;
+        }
+
+        .contact-footer-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+        }
+
+        /* Logo del footer */
+        .footer-logo {
+            display: block;
+            width: 150px;
+            flex-shrink: 0;
+        }
+
+        .contact-footer-links {
+            display: flex;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .contact-footer-links span,
+        .contact-footer-links a {
+            color: #7f8790;
+            font-family: var(--font-mono);
+            font-size: 9px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+        }
+
+        .contact-footer-links a {
+            transition: color 0.3s ease;
+        }
+
+        .contact-footer-links a:hover {
+            color: #ffffff;
+        }
+
+        @media (max-width: 850px) {
+            .header-logo {
+                width: 92px;
+            }
+
+            .header-logo .logo-image {
+                max-height: 62px;
+            }
+
+            .footer-logo {
+                width: 130px;
+            }
+
+            .contact-footer-content {
+                align-items: flex-start;
+                flex-direction: column;
+            }
+
+            .contact-footer-links {
+                width: 100%;
+                align-items: flex-start;
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <div class="nav-wrap">
+
+            <!-- Logo real del header -->
+            <a
+                href="index.html"
+                class="header-logo"
+                aria-label="Detailers Garage - Inicio"
+            >
+                <img
+                    src="assets/img/logo.png"
+                    alt="Detailers Garage"
+                    class="logo-image"
+                >
+            </a>
+
+            <button
+                class="menu-button"
+                type="button"
+                aria-label="Abrir menú"
+            >
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav>
+
+                <a href="index.html">
+                    Home
+                </a>
+
+                <a href="servicios.html">
+                    Servicios
+                </a>
+
+                <a
+                    class="active"
+                    href="contacto.html"
+                >
+                    Contacto
+                </a>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- HERO DE CONTACTO -->
+        <section class="page-hero contact-hero">
+
+            <div class="container">
+
+                <p class="eyebrow">
+                    Contacto / Empecemos
+                </p>
+
+                <h1>
+                    HABLEMOS
+                    <br>
+                    <span>DE TU AUTO.</span>
+                </h1>
+
+                <p>
+                    Te recomendamos el tratamiento ideal y coordinamos
+                    la atención en la sede más conveniente.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN Y FORMULARIO -->
+        <section class="contact-section section">
+
+            <div class="container contact-grid">
+
+                <!-- INFORMACIÓN DE CONTACTO -->
+                <div class="contact-info">
+
+                    <p class="eyebrow">
+                        Contacto directo
+                    </p>
+
+                    <h2>
+                        ESTAMOS
+                        <br>
+                        PARA ASESORARTE.
+                    </h2>
+
+                    <div class="contact-block">
+
+                        <small>INSTAGRAM</small>
+
+                        <a
+                            href="https://instagram.com/detailersgarageok/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            @detailersgarageok ↗
+                        </a>
+
+                    </div>
+
+                    <div class="contact-block">
+
+                        <small>NUESTRAS SEDES</small>
+
+                        <strong>
+                            Canning
+                            <br>
+                            Lomas de Zamora
+                        </strong>
+
+                    </div>
+
+                    <div class="contact-block">
+
+                        <small>ESPECIALIDADES</small>
+
+                        <strong>
+                            PPF · Cerámicos
+                            <br>
+                            Polarizados · Detailing
+                        </strong>
+
+                    </div>
+
+                </div>
+
+                <!-- FORMULARIO -->
+                <form class="contact-form">
+
+                    <p class="eyebrow">
+                        Solicitar presupuesto
+                    </p>
+
+                    <div class="field-row">
+
+                        <label>
+                            Nombre
+
+                            <input
+                                required
+                                type="text"
+                                name="nombre"
+                                placeholder="Tu nombre"
+                            >
+                        </label>
+
+                        <label>
+                            Teléfono
+
+                            <input
+                                required
+                                type="tel"
+                                name="telefono"
+                                placeholder="11 0000 0000"
+                            >
+                        </label>
+
+                    </div>
+
+                    <label>
+                        Email
+
+                        <input
+                            required
+                            type="email"
+                            name="email"
+                            placeholder="tu@email.com"
+                        >
+                    </label>
+
+                    <label>
+                        Vehículo
+
+                        <input
+                            type="text"
+                            name="vehiculo"
+                            placeholder="Marca, modelo y año"
+                        >
+                    </label>
+
+                    <label>
+                        Sede preferida
+
+                        <select
+                            required
+                            name="sede"
+                        >
+                            <option value="">
+                                Seleccioná una sede
+                            </option>
+
+                            <option value="Canning">
+                                Canning
+                            </option>
+
+                            <option value="Lomas de Zamora">
+                                Lomas de Zamora
+                            </option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Servicio
+
+                        <select
+                            required
+                            name="servicio"
+                        >
+                            <option value="">
+                                Seleccioná una opción
+                            </option>
+
+                            <option value="PPF">
+                                PPF
+                            </option>
+
+                            <option value="Tratamiento cerámico">
+                                Tratamiento cerámico
+                            </option>
+
+                            <option value="Polarizados">
+                                Polarizados
+                            </option>
+
+                            <option value="Interiores">
+                                Interiores
+                            </option>
+
+                            <option value="Sacabollos">
+                                Sacabollos
+                            </option>
+
+                            <option value="Detailing completo">
+                                Detailing completo
+                            </option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Mensaje
+
+                        <textarea
+                            name="mensaje"
+                            rows="4"
+                            placeholder="¿Qué resultado estás buscando?"
+                        ></textarea>
+                    </label>
+
+                    <button
+                        class="btn btn-primary"
+                        type="submit"
+                    >
+                        Enviar consulta
+                        <b>↗</b>
+                    </button>
+
+                    <p
+                        class="form-success"
+                        hidden
+                    >
+                        ✓ Recibimos tu consulta. Te contactaremos muy pronto.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <!-- MAPA VISUAL -->
+        <section class="map-section">
+
+            <div class="map-lines"></div>
+
+            <div class="map-pin">
+
+                <i>DG</i>
+
+                <span>
+                    DETAILERS GARAGE
+                    <br>
+                    <small>
+                        Canning · Lomas de Zamora
+                    </small>
+                </span>
+
+            </div>
+
+            <a
+                href="https://instagram.com/detailersgarageok/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-ghost"
+            >
+                Ver Instagram ↗
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="contact-footer">
+
+        <div class="container contact-footer-content">
+
+            <!-- Logo real del footer -->
+            <a
+                href="index.html"
+                class="footer-logo"
+                aria-label="Detailers Garage - Inicio"
+            >
+                <img
+                    src="assets/img/logo.png"
+                    alt="Detailers Garage"
+                    class="logo-image"
+                    loading="lazy"
+                >
+            </a>
+
+            <div class="contact-footer-links">
+
+                <span>
+                    © 2026 DETAILERS GARAGE
+                </span>
+
+                <a href="index.html">
+                    Volver al inicio →
+                </a>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
