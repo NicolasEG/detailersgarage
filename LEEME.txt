@@ -1,11 +1,12 @@
 DETAILERS GARAGE - SITIO WEB HTML
 
-Esta carpeta contiene todo lo necesario para usar el sitio:
+Contenido:
 - index.html: página principal
 - servicios.html: página de servicios
+- galeria.html: galería con filtros y vista ampliada
 - contacto.html: página de contacto
-- styles.css: todos los estilos
-- script.js: menú, animaciones y formulario
+- styles.css: diseño, responsive y animaciones
+- script.js: loader, menú, efectos de scroll, galería y formulario
 
 Para verlo, abrí index.html con doble clic.
 Para publicarlo, subí la carpeta completa a tu hosting.
