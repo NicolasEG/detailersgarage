@@ -39,3 +39,248 @@ footer{padding:75px 0 25px;background:#030506}.footer-grid{display:grid;grid-tem
 .authorized{position:relative;overflow:hidden;background:linear-gradient(180deg,#050709,#080b10)}.authorized:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,transparent 49.9%,#ffffff08 50%,transparent 50.1%)}.authorized-head{display:grid;grid-template-columns:1fr .65fr;align-items:end;gap:35px;margin-bottom:55px}.authorized-head .eyebrow{grid-column:1/-1}.authorized-head h2{font-size:clamp(54px,8vw,106px);margin:0}.authorized-head>p:not(.eyebrow){max-width:430px;color:#929ca7;line-height:1.75;margin:0 0 7px}.dealer-grid{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1fr;gap:20px}.dealer-card{position:relative;min-height:400px;padding:36px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;border:1px solid var(--line);background:linear-gradient(145deg,#10151b,#080b0f);transition:.5s}.dealer-card:before{content:"";position:absolute;width:300px;height:300px;right:-110px;top:-130px;border-radius:50%;filter:blur(60px);opacity:.23;transition:.5s}.ceramic-card:before{background:#ff0095}.garware-card:before{background:#ed1c24}.dealer-card:hover{transform:translateY(-9px);border-color:#ffffff40;box-shadow:0 30px 80px #0009}.dealer-card:hover:before{opacity:.38;transform:scale(1.15)}.dealer-badge{position:relative;align-self:flex-start;padding:9px 12px;border:1px solid #ffffff24;color:#aeb6bf;font:700 8px var(--mono);letter-spacing:.17em}.dealer-logo{position:relative;height:145px;display:grid;place-items:center;padding:18px}.dealer-logo img{max-width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 15px 25px #0009)}.dealer-card p{position:relative;max-width:500px;margin:15px 0 10px;color:#89939e;font-size:13px;line-height:1.7}.dealer-line{position:absolute;left:0;bottom:0;width:0;height:3px;background:linear-gradient(90deg,var(--blue),var(--red));transition:.6s}.dealer-card:hover .dealer-line{width:100%}
 @media(max-width:850px){.about-grid{grid-template-columns:1fr;gap:50px}.authorized-head{grid-template-columns:1fr}.authorized-head .eyebrow{grid-column:auto}.dealer-grid{grid-template-columns:1fr}.gallery-featured .gallery-item,.gallery-featured .gallery-item:nth-child(2),.gallery-featured .gallery-item:nth-child(3),.gallery-featured .gallery-item:nth-child(4n+2),.gallery-featured .gallery-item:nth-child(4n+3){height:460px}}
 @media(max-width:540px){.youtube-glass{padding:8px;border-radius:19px}.youtube-glass:before{border-radius:19px}.youtube-frame{border-radius:13px}.dealer-card{min-height:340px;padding:25px}.dealer-logo{height:120px;padding:12px}.gallery-featured .gallery-item,.gallery-featured .gallery-item:nth-child(2),.gallery-featured .gallery-item:nth-child(3),.gallery-featured .gallery-item:nth-child(4n+2),.gallery-featured .gallery-item:nth-child(4n+3){height:420px}}
+
+/* Cinematic home and interactive service demonstrations */
+:root { --accent: #75b3ff; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+html { scroll-padding-top: 100px; }
+body:not(.js) .loader { display: none; }
+body:not(.js) :is(.reveal,.reveal-left,.reveal-right,.stagger,.stagger > *) { opacity: 1; transform: none; }
+.home-nav { justify-content: space-between; }
+.header-logo { display: block; width: 118px; }
+.hero {
+  min-height: 640px;
+  height: 100svh;
+  isolation: isolate;
+  display: flex;
+  align-items: flex-end;
+  background: #050709;
+}
+.hero-bg {
+  background: #08090a url('assets/img/hero.webp') center 55% / cover no-repeat;
+  animation: none;
+}
+.hero::after {
+  z-index: 0;
+  pointer-events: none;
+  background: linear-gradient(0deg,#050709 0%,#050709ba 16%,transparent 66%),linear-gradient(90deg,#050709d6,transparent 74%),linear-gradient(180deg,#050709ba,transparent 27%);
+}
+.hero-content { position: relative; z-index: 1; padding-bottom: clamp(100px,15vh,175px); }
+.hero .eyebrow { color: #d9e8fb; margin-bottom: 16px; }
+.hero h1 { font-size: clamp(3.2rem,8.4vw,9rem); line-height: .86; letter-spacing: -.075em; margin: 0; }
+.hero h1 em { color: var(--accent); font-style: normal; }
+.hero-lead { max-width: 30ch; margin: 24px 0; color: #edf3fa; }
+.hero-bottom { position: absolute; z-index: 2; inset: auto 0 26px; display: flex; justify-content: space-between; gap: 16px; padding-top: 16px; border-top: 1px solid #ffffff45; font: 600 .72rem var(--mono); }
+.hero-bottom a:hover { color: var(--accent); }
+.hero-bottom span { text-align: right; color: #bcc9d7; }
+.video-frame::after { display: none; }
+.video-status { top: 16px; bottom: auto; pointer-events: none; text-shadow: 0 1px 6px #000; }
+.experience { background: #090e15; border-block: 1px solid var(--line); }
+.experience-row { display: grid; grid-template-columns: minmax(0,.78fr) minmax(0,1.22fr); align-items: center; gap: clamp(24px,6vw,92px); border-top: 1px solid var(--line); padding-block: clamp(32px,6vw,80px); }
+.experience-row:last-child { padding-bottom: 0; }
+.experience-copy h3 { font-size: clamp(2rem,4vw,4rem); line-height: .97; letter-spacing: -.055em; margin: 12px 0 16px; }
+.experience-copy p:not(.eyebrow) { max-width: 34ch; color: #bcc7d2; line-height: 1.65; margin-bottom: 20px; }
+.experience-demo { min-width: 0; border: 1px solid #263749; background: #0b121c; }
+.polish-stage { position: relative; overflow: hidden; aspect-ratio: 16/10; background: #141d2b; }
+.polish-stage { touch-action: pan-y; cursor: crosshair; }
+.demo-photo,.polish-stage canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.polish-stage canvas,.demo-tag { pointer-events: none; }
+.demo-tag { position: absolute; z-index: 2; top: 12px; left: 12px; padding: 7px 9px; background: #070a11db; font: 600 .68rem var(--mono); }
+.demo-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px; color: #c2ccda; font-size: .8rem; }
+.demo-controls input { flex: 1 1 80px; min-width: 0; width: 80px; accent-color: var(--accent); }
+.demo-button { min-height: 42px; padding: 6px 12px; border: 1px solid #405c7b; background: #111e2f; color: #eef5ff; font: inherit; cursor: pointer; }
+.demo-button:hover { background: #203957; }
+.home-gallery-grid { display: grid; grid-template-columns: 1.45fr 1fr 1fr; gap: 12px; }
+.home-gallery-grid a { display: grid; position: relative; min-width: 0; overflow: hidden; background: var(--panel2); }
+.home-gallery-grid img { width: 100%; height: clamp(245px,40vw,540px); display: block; object-fit: cover; transition: transform .6s; }
+.home-gallery-grid a:hover img { transform: scale(1.045); }
+.home-gallery-grid a > span { position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; padding: 34px 14px 15px; background: linear-gradient(transparent,#050709e6); font-weight: 700; }
+.gallery-item:target { outline: 2px solid var(--accent); outline-offset: 4px; }
+.gallery-item[hidden] { display: none; }
+.gallery-filters { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+dialog.lightbox { color: #fff; max-width: none; max-height: none; width: 100%; height: 100%; border: 0; margin: 0; padding: 52px 52px 35px; inset: 0; }
+dialog.lightbox:not([open]) { display: none; }
+dialog.lightbox[open] { visibility: visible; opacity: 1; display: grid; grid-template-rows: minmax(0,1fr) auto; justify-items: center; gap: 12px; background: #030509f5; }
+dialog.lightbox img { width: auto; height: 100%; max-height: 100%; max-width: 100%; object-fit: contain; }
+.lightbox-prev,.lightbox-next { position: absolute; top: 48%; width: 44px; height: 48px; border: 1px solid #ffffff40; color: #fff; background: #101b29; font-size: 28px; cursor: pointer; }
+.lightbox-prev { left: 5px; }
+.lightbox-next { right: 5px; }
+@media (max-width: 760px) {
+  .hero { min-height: 580px; }
+  .hero-bg { background-position: center center; }
+  .hero::after { background: linear-gradient(0deg,#050709 0%,#050709c9 27%,transparent 68%,#050709bd); }
+  .hero-content { padding-bottom: 105px; }
+  .hero-bottom { font-size: .64rem; }
+  .experience-row { grid-template-columns: 1fr; }
+  .home-gallery-grid { grid-template-columns: 1fr 1fr; }
+  .home-gallery-grid a:first-child { grid-column: 1/-1; }
+  .home-gallery-grid img { height: clamp(160px,53vw,340px); }
+}
+@media (max-width: 360px) {
+  .hero h1 { font-size: 2.75rem; }
+  .hero-bottom { letter-spacing: -.035em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after { animation-duration: .01ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .loader,.js .loader { display: none; }
+  body.loading { overflow: auto; }
+  body :is(.reveal,.reveal-left,.reveal-right,.stagger,.stagger > *) { opacity: 1; transform: none; }
+}
+body.lightbox-active { overflow: hidden; }
+
+@media (max-width: 760px) {
+  .hero-bottom { padding-right: 64px; }
+  .hero-content { text-shadow: 0 2px 16px #050709e6; }
+}
+dialog.lightbox .lightbox-caption { position: static; align-self: center; text-align: center; line-height: 1.45; margin: 0; }
+.menu-button { position: relative; z-index: 1; min-width: 48px; min-height: 48px; cursor: pointer; touch-action: manipulation; }
+.loader.done { pointer-events: none; }
+main { overflow-x: clip; }
+
+.experience { background: #e8ebef; color: #111820; padding-block: clamp(64px,9vw,136px); }
+.experience .eyebrow { color: #204e79; }
+.experience h2 { color: #111820; }
+.experience h2 span { color: #405a72; }
+.experience .text-link { color: #154d81; }
+.experience-row { border-color: #a9b5c2; gap: clamp(28px,4vw,68px); }
+.experience-row:first-of-type,.experience-row:last-child { grid-template-columns: 1fr; }
+.experience-row:is(:first-of-type,:last-child) .experience-copy { display: grid; grid-template-columns: minmax(0,1.2fr) minmax(0,.8fr); column-gap: 34px; align-items: end; }
+.experience-row:is(:first-of-type,:last-child) .experience-copy .eyebrow { grid-column: 1/-1; }
+.experience-row:is(:first-of-type,:last-child) .experience-copy h3 { margin: 8px 0 0; }
+.experience-row:is(:first-of-type,:last-child) .experience-copy p:not(.eyebrow) { margin: 0; }
+.experience-row:is(:first-of-type,:last-child) .experience-copy .text-link { margin-top: 14px; }
+.experience-copy h3 { font-size: clamp(2.4rem,6.3vw,6.8rem); }
+.experience-copy p:not(.eyebrow) { color: #344958; }
+.experience-demo { border-color: #32475a; }
+.experience .polish-stage { aspect-ratio: 2.08; }
+.polish-stage[data-brushing] { cursor: none; }
+.polish-tool { display: none; position: absolute; z-index: 3; pointer-events: none; left: var(--brush-x); top: var(--brush-y); width: 15%; aspect-ratio: 1; transform: translate(-50%,-50%); border: clamp(4px,.6vw,10px) solid #fb3b21; border-radius: 50%; box-shadow: 0 3px 12px #000b, inset 0 0 12px #000c; background: radial-gradient(circle,#151e27 0 8%,#c4dbeb 9% 12%,#0a1119d4 13% 21%,#34475888 22%,transparent 68%); }
+.polish-stage[data-brushing] .polish-tool { display: block; }
+@media (max-width: 760px) {
+  .drive-scene.drive-scrub { min-height: 195svh; }
+  .drive-layout { width: calc(100% - 32px); align-content: end; padding-bottom: 145px; }
+  .drive-media { inset: 0; }
+  .drive-sticky::after { background: linear-gradient(0deg,#070b12 1%,#070b12cb 33%,transparent 65%); }
+  .drive-copy h2 { font-size: clamp(3.1rem,12vw,5.5rem); }
+  .drive-controls { bottom: 56px; gap: 8px; grid-template-columns: auto 1fr; padding-right: 56px; }
+  .drive-controls a { grid-column: 1/-1; }
+  .experience-row:is(:first-of-type,:last-child) .experience-copy { display: block; }
+  .experience-row:is(:first-of-type,:last-child) .experience-copy h3 { margin-bottom: 14px; }
+  .experience .polish-stage { aspect-ratio: 1.36; }
+}
+
+
+
+
+/* Full-bleed push from the workshop view to the SF90 headlight. */
+.garage-hero { position: relative; background: #080a0e; }
+.garage-shot { position: relative; }
+.garage-front,.garage-close { display: block; width: 100%; height: 100svh; }
+.garage-shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.garage-front { transform-origin: 35% 63%; }
+.garage-close { position: relative; isolation: isolate; overflow: hidden; }
+.garage-close img { object-position: 36% center; transform-origin: 36% 55%; }
+.garage-close::after { content: ""; position: absolute; inset: 0; background: linear-gradient(220deg,#030508b0,transparent 48%); pointer-events: none; }
+.garage-title {
+  position: absolute; z-index: 1; inset: clamp(105px,15svh,170px) max(24px,6vw) auto auto;
+  margin: 0; font-size: clamp(2.15rem,5.8vw,6rem); line-height: .91; letter-spacing: -.065em;
+  text-align: right; color: #fff; text-shadow: 0 2px 14px #07090db0;
+}
+.garage-hero.has-zoom { height: 188svh; }
+.has-zoom .garage-shot { position: sticky; top: 0; height: 100svh; overflow: hidden; }
+.has-zoom .garage-close { position: absolute; inset: 0; opacity: 0; }
+.site-header:has(.home-nav):not(.scrolled) { background: linear-gradient(180deg,#050709de,#05070964 72%,transparent); }
+@media (max-width: 700px) {
+  .garage-front { object-position: 49% center; }
+  .garage-title { inset: 105px 20px auto auto; font-size: clamp(2.12rem,9vw,3.5rem); }
+}
+.experience .demo-tag { color: #eef4ff; background: #0b1018e8; }
+
+
+/* Both BMW images use the same close, landscape framing. */
+.experience .experience-demo:has(.polish-stage) { width: 100%; justify-self: stretch; }
+.experience .polish-stage { aspect-ratio: var(--polish-aspect, 16/9); touch-action: none; user-select: none; }
+.polish-stage .demo-photo { object-fit: fill; pointer-events: none; }
+.polish-stage .polish-tool { width: 8.9%; }
+
+.experience .ppf-info { grid-template-columns: 1fr; }
+.ppf-info h3 { font-size: clamp(2.3rem,4.9vw,5.1rem); }
+.experience .mustang-cleaning { grid-template-columns: 1fr; gap: clamp(20px,3vw,36px); }
+.mustang-cleaning .experience-copy p { margin-bottom: 0; }
+
+/* The Mustang chapter uses a viewport-sized frame, like the opening hero. */
+.mustang-sequence { min-width: 0; background: #080b10; }
+.mustang-slides { display: grid; }
+.mustang-slide { position: relative; isolation: isolate; height: 100svh; min-width: 0; margin: 0; color: #fff; }
+.mustang-slide picture,.mustang-slide img { display: block; width: 100%; height: 100%; }
+.mustang-slide img { object-fit: cover; }
+.mustang-slide::after {
+  content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: linear-gradient(0deg,#050709e6, #05070964 24%,transparent 53%);
+}
+.mustang-slide figcaption {
+  position: absolute; z-index: 1; display: grid; gap: .55rem;
+  inset: auto auto clamp(65px,11svh,125px) max(24px,7vw);
+  max-width: min(33rem, calc(100% - 5rem));
+  text-shadow: 0 2px 16px #050709; line-height: 1.45;
+}
+.mustang-slide figcaption strong { font-size: clamp(2rem,5.7vw,5.5rem); line-height: .95; letter-spacing: -.06em; }
+.mustang-slide figcaption span { color: #e2ebf6; }
+.mustang-sequence.has-scroll::after { content: ""; display: block; height: 164svh; }
+.mustang-sequence.has-scroll .mustang-slides { position: sticky; top: 0; height: 100svh; overflow: hidden; isolation: isolate; }
+.mustang-sequence.has-scroll .mustang-slide { grid-area: 1 / 1; }
+@media (max-width: 760px) {
+  .mustang-slide:first-child img { object-position: 55% center; }
+  .mustang-slide:nth-child(2) img { object-position: 56% center; }
+  .mustang-slide:nth-child(3) img { object-position: 62% center; }
+  .mustang-slide figcaption { inset: auto auto 84px 20px; }
+  .mustang-slide figcaption span { font-size: .88rem; }
+  .mustang-sequence.has-scroll::after { height: 136svh; }
+}
+@media (max-width: 760px) and (orientation: portrait) {
+  .mustang-slide:nth-child(n) img { object-position: center; }
+}
+body:has(.mustang-sequence.has-scroll) { overflow-x: clip; }
+
+/* Mustang comparison uses one reversible reveal, with no separate toolbar. */
+.mustang-compare { position: relative; isolation: isolate; aspect-ratio: 1672/941; overflow: hidden; --split: 100%; cursor: ew-resize; touch-action: none; user-select: none; }
+.mustang-compare img { display: block; width: 100%; height: 100%; object-fit: fill; pointer-events: none; }
+.mustang-compare .mustang-compare-clean { position: absolute; inset: 0; clip-path: inset(0 0 0 var(--split)); }
+.mustang-compare-line { position: absolute; inset: 0 auto 0 clamp(1px,var(--split),calc(100% - 1px)); width: 2px; transform: translateX(-50%); background: #f3f8ff; box-shadow: 0 0 12px #02050ba0; pointer-events: none; }
+.mustang-compare input { position: absolute; inset: 0; opacity: 0; margin: 0; width: 100%; height: 100%; pointer-events: none; }
+.mustang-compare:focus-within { outline: 2px solid var(--accent); outline-offset: -3px; }
+.mustang-compare-frame { width: 100%; }
+
+.sf90-feature { background: radial-gradient(ellipse at 12% 76%,#152237 0%,transparent 45%),#0a0d12; overflow: clip; }
+.sf90-layout { display: grid; grid-template-columns: minmax(0,.84fr) minmax(0,1.16fr); align-items: center; gap: clamp(32px,7vw,100px); }
+.sf90-project { margin: 0; position: relative; max-width: 520px; width: 100%; justify-self: end; }
+.sf90-project .video-frame { aspect-ratio: 4/5; border-radius: 0; border-top: 2px solid #a9ceff; }
+.sf90-project .video-frame video { object-fit: contain; background: #06080c; }
+.sf90-project figcaption { display: grid; gap: 5px; padding: 13px 0; border-bottom: 1px solid #d2e3f143; color: #ecf5ff; }
+.sf90-project figcaption span { color: #a3b4c9; font: 600 .67rem var(--mono); text-transform: uppercase; letter-spacing: .13em; }
+.sf90-feature-copy h2 { margin: 14px 0 24px; font-size: clamp(2.4rem,4.7vw,5.1rem); line-height: .99; letter-spacing: -.055em; overflow-wrap: anywhere; }
+.sf90-feature-copy h2 em { color: var(--accent); font-style: normal; }
+.sf90-feature-copy > p:not(.eyebrow) { color: #aebed0; max-width: 46ch; line-height: 1.75; }
+@media (max-width: 760px) {
+  .sf90-layout { grid-template-columns: 1fr; gap: 36px; }
+  .sf90-project { justify-self: start; }
+  .sf90-feature-copy { grid-row: 1; }
+}
+
+.authorized .authorized-head h2 { font-size: clamp(2.55rem,7.3vw,6.5rem); line-height: .86; }
+.authorized-head h2 > span { display: block; color: #eef5ff; -webkit-text-stroke: 0; }
+.authorized-head h2 > span:last-child { color: var(--accent); }
+.authorized .dealer-grid { gap: 0; border-block: 1px solid #a9c2dd38; }
+.authorized .dealer-card { min-height: 260px; justify-content: center; gap: 22px; padding: clamp(18px,3.5vw,42px); border: 0; background: none; }
+.authorized .dealer-card + .dealer-card { border-left: 1px solid #a9c2dd38; }
+.authorized .dealer-card::before { content: none; }
+.authorized .dealer-card:hover { transform: none; box-shadow: none; }
+.authorized .dealer-logo { position: relative; height: 120px; max-width: 480px; padding: 0; }
+.authorized .dealer-logo img { position: absolute; inset: 0 auto 0 0; width: min(100%,440px); height: 100%; object-fit: contain; object-position: left center; }
+.authorized .garware-card .dealer-logo img { filter: brightness(1.47) drop-shadow(0 10px 18px #0007); }
+.authorized .dealer-card p { color: #b2c0d0; margin: 0; }
+@media (max-width: 850px) {
+  .authorized .dealer-card + .dealer-card { border-left: 0; border-top: 1px solid #a9c2dd38; }
+}
+
+

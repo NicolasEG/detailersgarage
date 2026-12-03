@@ -10,3 +10,8 @@ Contenido:
 
 Para verlo, abrí index.html con doble clic.
 Para publicarlo, subí la carpeta completa a tu hosting.
+
+
+Portada
+Al hacer scroll, la foto frontal de la SF90 se acerca hasta el primer plano del faro. El título aparece en la esquina superior derecha de la segunda foto.
+
