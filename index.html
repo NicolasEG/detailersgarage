@@ -4,9 +4,15 @@
 <main>
 <section class="garage-hero" id="recorrido" aria-label="Detailers Garage">
   <div class="garage-shot">
-    <img class="garage-front" src="assets/img/sf90-portada-frente.webp" alt="Ferrari SF90 roja vista de frente en el taller de Detailers Garage" fetchpriority="high">
+    <picture>
+      <source media="(max-width: 760px) and (orientation: portrait)" srcset="assets/img/sf90-portada-frente-movil.webp">
+      <img class="garage-front" src="assets/img/sf90-portada-frente.webp" alt="Ferrari SF90 roja vista de frente en el taller de Detailers Garage" fetchpriority="high">
+    </picture>
     <div class="garage-close">
-      <img src="assets/img/sf90-portada-faro.webp" alt="Primer plano del faro de la Ferrari SF90 en el taller">
+      <picture>
+        <source media="(max-width: 760px) and (orientation: portrait)" srcset="assets/img/sf90-portada-faro-movil.webp">
+        <img src="assets/img/sf90-portada-faro.webp" alt="Primer plano del faro de la Ferrari SF90 en el taller">
+      </picture>
       <h1 class="garage-title">Obsesión por<br>el detalle.</h1>
     </div>
   </div>

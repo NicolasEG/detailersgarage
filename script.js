@@ -238,6 +238,7 @@ if (window.gsap && window.ScrollTrigger) {
 document.body.insertAdjacentHTML('beforeend','<a class="whatsapp-float" href="https://wa.me/5491132466885?text=Hola%20Detailers%20Garage%2C%20quiero%20hacer%20una%20consulta" target="_blank" rel="noopener noreferrer" aria-label="Consultar por WhatsApp"><span>¿Hablamos?</span><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16.01 3C8.83 3 3 8.73 3 15.8c0 2.49.73 4.91 2.12 6.97L3 29l6.46-2.08a13.2 13.2 0 0 0 6.54 1.76h.01C23.18 28.68 29 22.94 29 15.87 29 8.8 23.18 3 16.01 3Zm7.65 18.28c-.32.89-1.88 1.7-2.62 1.81-.67.1-1.51.15-2.44-.15-.56-.18-1.29-.42-2.22-.82-3.9-1.66-6.44-5.53-6.64-5.79-.19-.26-1.58-2.07-1.58-3.95s1-2.8 1.35-3.18c.35-.38.77-.48 1.03-.48h.74c.24.01.55-.09.87.65.32.75 1.09 2.62 1.19 2.81.1.19.16.42.03.68-.13.26-.19.42-.39.65-.19.23-.41.5-.58.67-.19.19-.39.4-.17.78.23.39 1.01 1.64 2.16 2.66 1.49 1.3 2.74 1.7 3.13 1.9.39.19.61.16.84-.1.23-.26.97-1.12 1.23-1.51.26-.39.52-.32.87-.19.35.13 2.23 1.04 2.62 1.23.39.19.65.29.74.45.1.16.1.91-.22 1.8Z"/></svg></a>');
 
 
+const mobilePortrait = "(max-width: 760px) and (orientation: portrait)";
 const garageZoom = document.querySelector('.garage-hero');
 if (garageZoom && window.gsap && window.ScrollTrigger) {
   const front = garageZoom.querySelector('.garage-front');
@@ -245,12 +246,19 @@ if (garageZoom && window.gsap && window.ScrollTrigger) {
   const closeImage = close.querySelector('img');
   const title = close.querySelector('.garage-title');
 
-  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+  gsap.matchMedia().add({ all: 'all', mobile: mobilePortrait, reduced: '(prefers-reduced-motion: reduce)' }, ({ conditions }) => {
+    if (conditions.reduced) return;
     garageZoom.classList.add('has-zoom');
     const timeline = gsap.timeline({
       scrollTrigger: { trigger: garageZoom, start: 'top top', end: 'bottom bottom', scrub: .25 }
     });
-    timeline
+    if (conditions.mobile) {
+      timeline
+        .to(front, { scale: 2.28, xPercent: 13, yPercent: -5, duration: .68, ease: 'power2.inOut' }, 0)
+        .to(close, { opacity: 1, duration: .32, ease: 'sine.inOut' }, .32)
+        .fromTo(closeImage, { scale: 1.03 }, { scale: 1.19, duration: .69, ease: 'power2.out' }, .32)
+        .fromTo(title, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: .23, ease: 'power3.out' }, .66);
+    } else timeline
       .to(front, { scale: 1.86, duration: .72, ease: 'power1.inOut' }, 0)
       .to(close, { opacity: 1, duration: .3, ease: 'sine.inOut' }, .36)
       .fromTo(closeImage, { scale: 1.045 }, { scale: 1.14, duration: .64, ease: 'power1.out' }, .36)
@@ -265,7 +273,8 @@ if (mustangSequence && window.gsap && window.ScrollTrigger) {
   const frame = mustangSequence.querySelector('.mustang-slides');
   const slides = [...frame.querySelectorAll('.mustang-slide')];
 
-  gsap.matchMedia().add('(prefers-reduced-motion: no-preference)', () => {
+  gsap.matchMedia().add({ all: 'all', mobile: mobilePortrait, reduced: '(prefers-reduced-motion: reduce)' }, ({ conditions }) => {
+    if (conditions.reduced) return;
     mustangSequence.classList.add('has-scroll');
     for (const image of frame.querySelectorAll('img')) image.loading = 'eager';
     gsap.set(slides.slice(1), { autoAlpha: 0 });
@@ -281,6 +290,11 @@ if (mustangSequence && window.gsap && window.ScrollTrigger) {
 
     slides.slice(1).forEach((slide, index) => {
       timeline.to(slide, { autoAlpha: 1, duration: .44, ease: 'sine.inOut' }, index + .52);
+      if (conditions.mobile) {
+        timeline.fromTo(slide.querySelector('img'), { scale: 1.11 }, {
+          scale: 1, duration: .44, ease: 'power2.out'
+        }, index + .52);
+      }
     });
     timeline.to({}, { duration: .35 });
 

@@ -284,3 +284,14 @@ body:has(.mustang-sequence.has-scroll) { overflow-x: clip; }
 }
 
 
+
+.garage-shot picture { display: block; width: 100%; height: 100%; }
+.garage-shot > picture { height: 100svh; }
+@media (max-width: 760px) and (orientation: portrait) {
+  .garage-hero.has-zoom { height: 208svh; }
+  .garage-front { object-position: center; transform-origin: 28% 58%; }
+  .garage-close img { object-position: center; transform-origin: 42% 61%; }
+  .garage-close::after { background: linear-gradient(180deg,#030508ae,transparent 44%); }
+  .garage-title { inset: max(105px,14svh) 20px auto auto; font-size: clamp(2.3rem,10vw,4rem); }
+  .mustang-slide { overflow: hidden; }
+}
